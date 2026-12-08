@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import ceil from '../src/ceil.js';
 
-// This is a comment
+// This is a comment :D
 
 describe('ceil', () => {
     it("rounds correctly up and not down", () =>{
