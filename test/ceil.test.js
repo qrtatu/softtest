@@ -6,5 +6,6 @@ describe('ceil', () => {
         assert.equal(ceil(1.001), 2);
         assert.equal(ceil(4.5), 5);
         assert.equal(ceil(4.49, 1), 4.5);
+        assert.equal(ceil(6.007), 7);
     })
 });
