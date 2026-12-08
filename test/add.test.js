@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import add from "../src/add.js";
 
-// This is a comment :D
+// This is a comment
 
 describe("add", () => {
     it("works with non-negative integers", () =>{
