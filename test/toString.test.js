@@ -1,5 +1,5 @@
 import assert from 'node:assert';
-import ceil from '../src/toString.js';
+import toString from '../src/toString.js';
 
 // This is a comment :D
 
