@@ -1,6 +1,8 @@
 import assert from "node:assert";
 import add from "../src/add.js";
 
+// This is a comment :D
+
 describe("add", () => {
     it("works with non-negative integers", () =>{
         assert.equal(add(0, 0), 0);
