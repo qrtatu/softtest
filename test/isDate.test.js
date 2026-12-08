@@ -6,9 +6,5 @@ describe('isDate', () => {
         assert.equal(isDate(new Date()), true)
         assert.equal(isDate('kuudes seittemättä'), false)
         assert.equal(isDate('1.1.1999'), false)
-        //assert.equal(isDate(), )
-        //assert.equal(isDate(), )
-        //assert.equal(isDate(), )
-        //assert.equal(isDate(), )
     })
 });
